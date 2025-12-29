@@ -1,3 +1,10 @@
+# This is a testing project
+This project includes all the files for my first time using react, and using Vite to set up a working web application.  
+I followed the following youtube tutoriaL nearly verbatim:
+- [YouTube Playlist](https://www.youtube.com/playlist?list=PLB4OYaYkKsG6Yd9SPQJNnl0c4HXV3J9Ae)
+
+
+# Below is the included README:
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
